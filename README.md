@@ -1,13 +1,13 @@
 # Hi, I'm Kundan Jaiswal 👋
 
-**Business Data Analyst · MSc Business Analytics, NEOMA Business School · Paris, France**
+**Business Data Analyst · MSc Business Analytics, NEOMA Business School**
 
 I turn operational data into reports, dashboards and decisions. I have 2+ years of experience in
 operational analytics and BI for global clients including **Mastercard** (via Teleperformance)
 and **Deliveroo** (via TaskUs), and I'm looking for **Data Analyst, Business Analyst and BI
-opportunities in France and Europe**.
+opportunities in France and Europe**. 
 
-🌐 [kundanjaiswal.com](https://kundanjaiswal.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kundanjaiswal02) · ✉️ Kundanjaiswal233@gmail.com
+📍 Paris, France · 🌐 [kundanjaiswal.com](https://kundanjaiswal.com) · 💼 [LinkedIn](https://www.linkedin.com/in/kundanjaiswal02) · ✉️ Kundanjaiswal233@gmail.com
 
 ---
 
